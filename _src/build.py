@@ -45,6 +45,13 @@ DZIALY = [
 
 # komentarze autora do cykli (słowa artysty)
 KOMENTARZE = {
+    'malarstwo_poplenerowe': {
+        'akapity': [
+            'Zupełnie naturalnie powstała dość obszerna kolekcja obrazów powstałych w różnych latach, głównie podczas plenerów malarskich organizowanych na Suwalszczyźnie. Malowane zazwyczaj realistycznie, w zgodzie i w pokorze wobec natury i pejzażu. Część inspirowana miejscem zamieszkania: Żubrówką, Wigrami oraz okolicznymi osadami.',
+            'W ferworze zwariowanego, chaotycznego świata naturalnie, że pragniemy odrobiny oddechu, zapomnienia, normalności i naturalności, w taki mam nadzieję nastrój wprowadza cykl pejzaży poplenerowych.',
+        ],
+        'opis': 'Poplenerowe: pejzaże z plenerów malarskich na Suwalszczyźnie, z Żubrówki, Wigier i okolic. Komentarz autora i 38 obrazów z podpisami.',
+    },
     'malarstwo_hasloobrazy': {
         'akapity': [
             'Hasłoobrazy to seria obrazów poprzez swoją formę nawiązujących do monotonii życia, rytmicznych i zamkniętych w powtórzenia schematycznych czynności, ale również, a może przede wszystkim seria opowiadająca o cykliczności naturalnych zjawisk istniejących w przyrodzie: fenomenie pór roku, deszczu, śniegu, słońca, wiatru, fal morskich, czy gromów podczas burzy.',
