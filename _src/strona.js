@@ -5,6 +5,9 @@ function zamknij(){nav.classList.remove('open');bt.setAttribute('aria-expanded',
 bt.addEventListener('click',function(){var o=!nav.classList.contains('open');nav.classList.toggle('open',o);bt.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''});
 nav.addEventListener('click',function(e){if(e.target.closest('a'))zamknij()});
 
+// bieżący cykl widoczny w przewijanym pasku na telefonie
+var cur=document.querySelector('.cykle [aria-current]');if(cur){var pas=cur.parentNode;if(pas.scrollWidth>pas.clientWidth)pas.scrollLeft=cur.offsetLeft-pas.offsetLeft-16}
+
 // powiększenie pracy w natywnym rozmiarze
 var lb=document.querySelector('.lb'),im=lb.querySelector('img'),cap=lb.querySelector('figcaption'),lista=[],nr=0;
 function pokaz(i){nr=(i+lista.length)%lista.length;var a=lista[nr];im.src=a.getAttribute('href');im.width=+a.dataset.w;im.height=+a.dataset.h;im.style.setProperty('--nw',a.dataset.w+'px');im.alt=a.dataset.cap;cap.textContent=a.dataset.cap}
