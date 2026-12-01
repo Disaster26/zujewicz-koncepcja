@@ -227,4 +227,99 @@ h1 span{display:block;font:400 clamp(17px,1.35vw,22px)/1.4 var(--sans);letter-sp
  .lb figure{max-width:calc(100vw - 16px)}
  .lb-p,.lb-n{top:auto!important;bottom:8px;transform:none!important}
 }
+
+/* podstrony */
+.okruszki ol{list-style:none;margin:0 0 28px;padding:0;display:flex;flex-wrap:wrap;gap:4px 0;font-size:14px;color:var(--ink2)}
+.okruszki li+li::before{content:"/";margin:0 10px;opacity:.5}
+.okruszki a{text-decoration:none;border-bottom:1px solid var(--line)}
+.okruszki a:hover{border-color:currentColor}
+.d-fotografia .okruszki ol{color:#9A9EA4}.d-fotografia .okruszki a{border-color:#3A3D42}
+.strona-dzialu,.strona-cyklu{padding-top:clamp(28px,3.5vw,48px)}
+.strona-dzialu h1,.cy-head h1{font-size:clamp(44px,5.4vw,92px)}
+.dz-head h2 a{text-decoration:none}
+.dz-head h2 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
+.skrot{padding:clamp(56px,6.5vw,104px) 0}
+.dalej{margin:36px 0 0}
+.btn small{font-weight:400;opacity:.75}
+.d-fotografia .btn{background:#fff;color:var(--ink)}
+.link{font-weight:500;text-decoration:none;border-bottom:2px solid var(--k2);padding-bottom:2px}
+.link::after{content:" →"}
+.link:hover{border-color:var(--ink)}
+.karty{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:40px 28px}
+.karta{display:block;text-decoration:none}
+.ok-img{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:var(--gray);padding:18px;overflow:hidden}
+.d-grafika .ok-img{background:#fff}
+.d-fotografia .ok-img{background:#1C1E20}
+.ok-img img{max-height:100%;width:auto;object-fit:contain;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
+.karta:hover .ok-img img{transform:scale(1.03)}
+.k-txt{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:12px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.d-fotografia .k-txt{border-color:#2C2F33}
+.k-txt b{font:400 26px/1.15 var(--serif)}
+.k-txt small{font-size:14px;color:var(--ink2);white-space:nowrap}
+.d-fotografia .k-txt small{color:#9A9EA4}
+.cy-head{margin-bottom:26px}
+.cy-dz{margin:0 0 10px;font-size:15px;font-weight:500}
+.cy-dz a{text-decoration:none}
+.cy-dz .cztery b{height:18px;width:7px}
+.cykle a{padding:12px 0;margin-bottom:-1px;font:500 16px/1.2 var(--sans);color:var(--ink2);text-decoration:none;border-bottom:3px solid transparent;transition:color .2s,border-color .2s}
+.cykle a small{font-size:12px;opacity:.7;margin-left:3px}
+.cykle a:hover,.cykle a[aria-current]{color:var(--ink)}
+.d-fotografia .cykle a{color:#9A9EA4}
+.d-fotografia .cykle a:hover,.d-fotografia .cykle a[aria-current]{color:#fff}
+.d-malarstwo .cykle a[aria-current]{border-color:var(--k2)}
+.d-fotografia .cykle a[aria-current]{border-color:var(--k1)}
+.d-grafika .cykle a[aria-current]{border-color:var(--k3)}
+.d-rysunek .cykle a[aria-current]{border-color:var(--k4)}
+/* komentarz autora i teksty: wygodna kolumna do czytania */
+.komentarz{display:grid;grid-template-columns:minmax(160px,1fr) minmax(0,680px) 1fr;gap:clamp(20px,4vw,64px);margin:8px 0 clamp(44px,5vw,72px);padding:clamp(28px,3.5vw,48px) 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.kom-et{font:500 13px/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin:0;padding-top:8px}
+.kom-et::before{content:"";display:block;width:34px;height:3px;background:var(--k2);margin-bottom:14px}
+.kom-txt{max-width:680px}
+.kom-txt p{font:400 clamp(19px,1.35vw,21px)/1.7 var(--serif);margin:0 0 1.05em;color:var(--ink);hyphens:manual}
+.kom-txt a{text-decoration:underline;text-decoration-color:var(--k2);text-decoration-thickness:2px;text-underline-offset:3px}
+.kom-pod{font:italic 400 19px/1.4 var(--serif)!important;color:var(--ink2)!important;margin-top:1.4em!important}
+.kom-pod::before{content:"";display:inline-block;width:28px;height:1px;background:currentColor;vertical-align:middle;margin-right:12px}
+.nast{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:clamp(48px,6vw,88px);border-top:1px solid var(--line);padding-top:22px}
+.d-fotografia .nast{border-color:#2C2F33}
+.nast a{text-decoration:none;font:400 clamp(22px,2vw,30px)/1.2 var(--serif)}
+.nast a small{display:block;font:400 14px/1.4 var(--sans);color:var(--ink2);margin-bottom:6px}
+.d-fotografia .nast a small{color:#9A9EA4}
+.nast .nx{text-align:right}
+.nast a:hover{text-decoration:underline;text-underline-offset:6px}
+.strona-tekst{padding:clamp(28px,3.5vw,48px) 0 clamp(64px,8vw,128px)}
+.strona-tekst h1{font-size:clamp(40px,4.6vw,76px);margin-bottom:24px}
+.strona-tekst .om-txt h2,.kontakt.strona-tekst h2{font-size:26px;margin:36px 0 12px}
+.sek{font-size:clamp(26px,2.2vw,34px);margin:48px 0 18px}
+.sek small{font:400 15px var(--sans);color:var(--ink2)}
+.lata h3{font-size:22px;margin-bottom:6px}
+.spis{list-style:none;margin:0 0 20px;padding:0;display:flex;flex-wrap:wrap;gap:8px 28px}
+.spis a{text-decoration:none;border-bottom:1px solid var(--line)}
+.tekst{padding:clamp(32px,4vw,56px) 0;border-top:1px solid var(--ink)}
+.tekst footer{max-width:680px;margin-top:8px}
+.tekst footer b{display:block;font:400 24px/1.3 var(--serif)}
+.tekst footer small{display:block;color:var(--ink2);font-size:15px;margin-top:4px}
+.polityka h2{font-size:26px;margin:32px 0 10px}
+.polityka .kom-txt p{font-size:18px}
+.zgoda{display:flex!important;gap:10px;align-items:flex-start;font-weight:400!important}
+.zgoda input{width:20px!important;height:20px;flex:none;margin-top:2px}
+.cta{background:var(--gray);padding:clamp(56px,7vw,104px) 0}
+.cta-in{display:grid;grid-template-columns:1fr auto auto;gap:24px 48px;align-items:center}
+.cta h2{font-size:clamp(32px,3.4vw,56px)}
+.cta .mail{margin:0}
+@media (max-width:960px){
+ .komentarz{grid-template-columns:1fr;gap:14px}
+ .cta-in{grid-template-columns:1fr;justify-items:start}
+}
+@media (max-width:700px){
+ .karty{grid-template-columns:1fr 1fr;gap:28px 14px}
+ .ok-img{padding:10px}
+ .k-txt{flex-direction:column;gap:2px}
+ .k-txt b{font-size:20px}
+ .k-txt small{font-size:13px}
+ .kom-txt p{font-size:18px;line-height:1.65}
+ .nast{grid-template-columns:1fr 1fr;gap:16px}
+ .nast a{font-size:19px}
+ .cykle a{white-space:nowrap;flex:none}
+ .okruszki ol{font-size:13px;margin-bottom:20px}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
