@@ -45,6 +45,13 @@ DZIALY = [
 
 # komentarze autora do cykli (słowa artysty)
 KOMENTARZE = {
+    'malarstwo_hasloobrazy': {
+        'akapity': [
+            'Hasłoobrazy to seria obrazów poprzez swoją formę nawiązujących do monotonii życia, rytmicznych i zamkniętych w powtórzenia schematycznych czynności, ale również, a może przede wszystkim seria opowiadająca o cykliczności naturalnych zjawisk istniejących w przyrodzie: fenomenie pór roku, deszczu, śniegu, słońca, wiatru, fal morskich, czy gromów podczas burzy.',
+            'Obrazy wykonane są w technice stemplowej, która polega na każdorazowym przygotowaniu stempla z określonym hasłem rytowanym w linoleum i odbijaniu go farbą olejną lub akrylową na podłożu. Powtarzalność stempla ma bezpośrednie odniesienie do grafiki, w ten sposób połączone zostały elementy grafiki i malarstwa. Efekt wizualny obrazów hasłowych czasem przypomina impresjonistyczny pointylizm, czasem widoczne są optyczne złudzenia jak w sztuce op-artu.',
+        ],
+        'opis': 'Hasłoobrazy: obrazy w technice stemplowej o monotonii życia i cykliczności zjawisk w przyrodzie. Komentarz autora i 61 prac z podpisami.',
+    },
     'malarstwo_martwe-natury': {
         'akapity': [
             'Codziennie przemierzając drogę do pracy widziałem zmasakrowane ciała małych i większych zwierząt, wgniecionych nieraz w asfalt kołami pędzących samochodów lub potrącone i leżące tuż przy krawędzi jezdni. Najpierw powstał cykl fotografii pt. <a href="{pre}fotografia/slady-zycia.html">„Ślady życia”</a>, ukazujący reporterskim spojrzeniem te martwe natury, dopiero po kilkunastu latach powstało 7 obrazów nawiązujących do cyklu fotograficznego.',
