@@ -327,4 +327,9 @@ h1 span{display:block;font:400 clamp(17px,1.35vw,22px)/1.4 var(--sans);letter-sp
 .skrot .praca{max-width:none!important}
 @media (max-width:1100px){.skrot .sciana{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:700px){.skrot .sciana{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}}
+.tekst{display:grid;grid-template-columns:minmax(160px,1fr) minmax(0,680px) 1fr;gap:clamp(20px,4vw,64px);align-items:start}
+.tekst footer{grid-column:1;grid-row:1;margin-top:4px}
+.tekst .kom-txt{grid-column:2}
+@media (max-width:960px){.tekst{grid-template-columns:1fr;gap:16px}.tekst footer,.tekst .kom-txt{grid-column:1}.tekst .kom-txt{grid-row:2}}
+@media (max-width:700px){.btn-l small{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
