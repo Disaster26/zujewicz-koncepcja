@@ -10,7 +10,7 @@ e = html.escape
 P['malarstwo_martwe-natury'].sort(key=lambda x: int(re.search(r'(\d+)', x['t']).group(1)))
 
 DZIALY = [
-    ('malarstwo', 'Malarstwo', 2, 'Obrazy olejne i akrylowe, kolaże i obiekty. Od portretów zwierząt domowych z lat 1998-2004 po cykl Hasłoobrazy, pokazywany w 2021 i 2022 roku w Sopocie, Giżycku, Świdnicy, Wilkasach i Oświęcimiu.', [
+    ('malarstwo', 'Malarstwo', 2, 'Obrazy olejne i akrylowe, kolaże i obiekty. Od studenckiego cyklu Ptaki, portretów zwierząt domowych z lat 1998-2004, po cykl Hasłoobrazy, pokazywany w 2021 i 2022 roku w Sopocie, Giżycku, Świdnicy, Wilkasach i Oświęcimiu.', [
         ('malarstwo_hasloobrazy', 'hasloobrazy', 'Hasłoobrazy'),
         ('malarstwo_notatnik-osobisty', 'notatnik-osobisty', 'Notatnik osobisty'),
         ('malarstwo_czlowiek', 'czlowiek', 'Człowiek'),
@@ -21,7 +21,7 @@ DZIALY = [
         ('malarstwo_poplenerowe', 'poplenerowe', 'Poplenerowe'),
         ('malarstwo_ptaki', 'ptaki', 'Ptaki'),
     ]),
-    ('fotografia', 'Fotografia', 1, 'Czarno-białe cykle graficzne, surrealistyczne fotomontaże i barwne zapisy z plenerów. Śląsk w technice gumy chromianowej z 1996 roku, Wigierskie memento mori, Ślady życia.', [
+    ('fotografia', 'Fotografia', 1, 'Czarno-białe cykle fotograficzne, surrealistyczne fotomontaże i barwne zapisy z plenerów. Śląsk w technice gumy chromianowej z 1996 roku, Wigierskie memento mori, Ślady życia.', [
         ('fotografia_fotomontaze', 'fotomontaze', 'Fotomontaże'),
         ('fotografia_dublostwory', 'dublostwory', 'Dublostwory'),
         ('fotografia_odbicia', 'odbicia', 'Odbicia'),
@@ -45,6 +45,24 @@ DZIALY = [
 
 # komentarze autora do cykli (słowa artysty)
 KOMENTARZE = {
+    'malarstwo_ptaki': {
+        'akapity': [
+            'Podczas studiów na ASP w Krakowie powstał cykl obrazów, ale również rysunków i grafik, w swojej formie nawiązujący do postaci ptaka, nie konkretnego, rzeczywistego lecz wyimaginowanego. Ptak był wtedy inspiracją do ekspresyjnego, pełnego wigoru, nieco abstrakcyjnego i surrealistycznego cyklu prac. Młodzieńcze szaleństwa, eksperymenty malarskie, nuta tajemniczości i niedopowiedzenia, tworzą niepowtarzalną aurę tego cyklu.',
+        ],
+        'opis': 'Ptaki: studencki cykl obrazów z krakowskiej ASP, ekspresyjny, nieco abstrakcyjny i surrealistyczny. Komentarz autora i 44 prace z podpisami.',
+    },
+    'malarstwo_zwierzeta-domowe': {
+        'akapity': [
+            'Cykl „Zwierzęta domowe” powstał dzięki stypendium otrzymanego z Ministerstwa Kultury i Sztuki. Po ukończeniu studiów i przeprowadzce z Krakowa na Suwalszczyznę, naturalnie moje zainteresowania światem zwierząt nabrały innego wymiaru. Z wyimaginowanego na bardziej realny, prosty. Ważne dla mnie w tym momencie były relacje człowieka i zwierząt hodowlanych i udomowionych, szczególnie w środowisku wiejskim, w którym zamieszkałem.',
+        ],
+        'opis': 'Zwierzęta domowe: cykl obrazów ze stypendium Ministerstwa Kultury i Sztuki o relacjach człowieka i zwierząt na wsi. Komentarz autora i 33 prace z podpisami.',
+    },
+    'malarstwo_czlowiek': {
+        'akapity': [
+            'W roku 2005 w ramach otrzymanego stypendium Prezydenta Miasta Suwałk, powstał cykl malarski „Człowiek”. Inspiracja popkulturą, trendami, modami, zachowaniami różnych grup społecznych, z krytycznym autorskim spojrzeniem.',
+        ],
+        'opis': 'Człowiek: cykl malarski z 2005 roku ze stypendium Prezydenta Miasta Suwałk, inspirowany popkulturą i zachowaniami grup społecznych. Komentarz autora i 34 prace z podpisami.',
+    },
     'malarstwo_poplenerowe': {
         'akapity': [
             'Zupełnie naturalnie powstała dość obszerna kolekcja obrazów powstałych w różnych latach, głównie podczas plenerów malarskich organizowanych na Suwalszczyźnie. Malowane zazwyczaj realistycznie, w zgodzie i w pokorze wobec natury i pejzażu. Część inspirowana miejscem zamieszkania: Żubrówką, Wigrami oraz okolicznymi osadami.',
@@ -153,7 +171,7 @@ def strona(sciezka, tytul, opis, tresc, aktywny='', glowna=False, extra_head='')
 <a class="skip" href="#tresc">Przejdź do treści</a>
 <header class="top" id="top">
  <div class="w top-in">
-  <a class="logo" href="{pre or './'}">Andrzej Zujewicz</a>
+  {'<span class="logo" aria-hidden="true"></span>' if glowna else '<a class="logo" href="' + (pre or './') + '">Andrzej Zujewicz</a>'}
   <button class="burger" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="sr">Menu</span></button>
   <nav id="menu" aria-label="Menu główne">{nav}</nav>
  </div>
@@ -282,7 +300,7 @@ glowna = f'''
 
 <section class="wstep" aria-label="O twórczości">
  <div class="w wstep-in">
-  <p class="lead">Cztery profile na czterech kolorach to cztery drogi tej samej pracowni: malarstwo, fotografia, grafika i rysunek. W twórczości odnoszę się do człowieka. Inspiruje mnie przyroda, głównie zwierzęta, żywioły i codzienność: to, co powtarzalne, cykliczne, ziemskie lub nieziemskie.</p>
+  <p class="lead">W twórczości odnoszę się do człowieka. Inspiruje mnie przyroda, moc żywiołów, świat zwierząt, to, co powtarzalne, cykliczne, ziemskie lub nieziemskie. Uwielbiam malarstwo, fotografię, grafikę i rysunek - to mój język komunikacji z odbiorcą, dający ogromne możliwości wyrazu i dużo satysfakcji.</p>
   <ul class="drogi">
    <li><a href="malarstwo/"><b class="k2"></b>Malarstwo<small>{sum(len(P[k]) for k, s, c in DZIALY[0][4])} prac w 9 cyklach</small></a></li>
    <li><a href="fotografia/"><b class="k1"></b>Fotografia<small>{sum(len(P[k]) for k, s, c in DZIALY[1][4])} fotografii w 8 cyklach</small></a></li>
@@ -334,6 +352,11 @@ glowna = f'''
 strony.append(strona('index.html', 'Andrzej Zujewicz - malarstwo, fotografia, grafika, rysunek',
                      'Andrzej Zujewicz, malarz, grafik, rysownik i fotograf z Suwalszczyzny, absolwent ASP w Krakowie. Prace w cyklach, biogram, wystawy i kontakt.',
                      glowna, glowna=True, extra_head=f'<script type="application/ld+json">{json.dumps(osoba, ensure_ascii=False)}</script>'))
+
+glowna_b = glowna.replace(skroty, '', 1)
+strona('wariant-glowna.html', 'Andrzej Zujewicz - malarstwo, fotografia, grafika, rysunek',
+       'Andrzej Zujewicz, malarz, grafik, rysownik i fotograf z Suwalszczyzny, absolwent ASP w Krakowie. Prace w cyklach, biogram, wystawy i kontakt.',
+       glowna_b, glowna=True)
 
 # ---------- działy i cykle ----------
 for key, nazwa, nr, opis, cykle in DZIALY:
