@@ -38,7 +38,7 @@ DZIALY = [
     ]),
     ('rysunek', 'Rysunek', 4, 'Rysunki flamastrem, tuszem i ołówkiem: multiplikacje, w tym Nieskończoność dedykowana Fangorowi, rysunek satyryczny i karykatura oraz wielkoformatowe Ptaki w technice mieszanej.', [
         ('rysunek_multiplikacje', 'multiplikacje', 'Multiplikacje'),
-        ('rysunek_humor', 'humor', 'Humor'),
+        ('rysunek_humor', 'karykatury', 'Karykatury'),
         ('rysunek_ptaki', 'ptaki', 'Ptaki'),
     ]),
 ]
@@ -509,6 +509,14 @@ tresc = f'''
 </section>'''
 strony.append(strona('polityka-prywatnosci.html', 'Polityka prywatności | Andrzej Zujewicz',
                      'Polityka prywatności strony andrzejzujewicz.pl: administrator danych, formularz kontaktowy, pliki cookies i prawa osób.', tresc))
+
+# ---------- przekierowania ze starych adresów (na hostingu docelowo 301) ----------
+for stary, nowy in [('rysunek/humor.html', 'karykatury.html')]:
+    cel = os.path.join(ROOT, *stary.split('/'))
+    open(cel, 'w', encoding='utf8', newline='\n').write(
+        f'<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+        f'<title>Przeniesiono</title><link rel="canonical" href="{nowy}"><meta http-equiv="refresh" content="0; url={nowy}">'
+        f'<script>location.replace("{nowy}"+location.hash)</script></head><body><a href="{nowy}">{nowy}</a></body></html>')
 
 # ---------- zasoby ----------
 shutil.copy(os.path.join(SRC, 'styl.css'), os.path.join(ROOT, 'styl.css'))
