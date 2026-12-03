@@ -126,6 +126,8 @@ def kafel(x, cykl, dzial, pre, sizes='(max-width: 700px) 46vw, 30vw'):
     if x['th'] < x['h']:
         src = f"{pre}img/p/{x['f']}-m.webp"
         posr = ''.join(f'{pre}img/p/{x["f"]}-{W}.webp {W}w, ' for W in x.get('sz', []))
+        if x.get('sz'):
+            sizes = '(max-width: 700px) 32vw, 280px'  # kafel ok. 90-125 px na telefonie, 170-240 px na desktopie
         srcset = f' srcset="{src} {x["tw"]}w, {posr}{full} {x["w"]}w" sizes="{sizes}"'
     else:
         src, srcset = full, ''
