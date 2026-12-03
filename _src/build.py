@@ -125,7 +125,8 @@ def kafel(x, cykl, dzial, pre, sizes='(max-width: 700px) 46vw, 30vw'):
     full = f"{pre}img/p/{x['f']}.webp"
     if x['th'] < x['h']:
         src = f"{pre}img/p/{x['f']}-m.webp"
-        srcset = f' srcset="{src} {x["tw"]}w, {full} {x["w"]}w" sizes="{sizes}"'
+        posr = ''.join(f'{pre}img/p/{x["f"]}-{W}.webp {W}w, ' for W in x.get('sz', []))
+        srcset = f' srcset="{src} {x["tw"]}w, {posr}{full} {x["w"]}w" sizes="{sizes}"'
     else:
         src, srcset = full, ''
     r = x['w'] / x['h']

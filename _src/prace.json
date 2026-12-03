@@ -3641,76 +3641,260 @@
 ],
 "rysunek_humor": [
 {
-"f": "rysunek-humor-myszy-rys",
-"w": 575,
-"h": 700,
-"tw": 394,
+"f": "rysunek-karykatury-1",
+"w": 1668,
+"h": 2400,
+"tw": 334,
 "th": 480,
-"t": "Prezent, tusz, papier"
+"sz": [
+800,
+1400
+],
+"t": ""
 },
 {
-"f": "rysunek-humor-spiesz",
-"w": 700,
-"h": 437,
-"tw": 700,
-"th": 437,
-"t": "Śpiesz się powoli, flamaster"
-},
-{
-"f": "rysunek-humor-p1620759",
-"w": 492,
-"h": 700,
-"tw": 337,
+"f": "rysunek-karykatury-cymes",
+"w": 1753,
+"h": 2400,
+"tw": 351,
 "th": 480,
-"t": "Karykatura, flamaster"
+"sz": [
+800,
+1400
+],
+"t": "Cymes"
 },
 {
-"f": "rysunek-humor-p1620764",
-"w": 490,
-"h": 700,
-"tw": 336,
+"f": "rysunek-karykatury-michas",
+"w": 1142,
+"h": 2201,
+"tw": 249,
 "th": 480,
-"t": "Karykatura, flamaster"
+"sz": [
+800
+],
+"t": "Michaś"
 },
 {
-"f": "rysunek-humor-p1620756",
-"w": 498,
-"h": 700,
+"f": "rysunek-karykatury-mysliwy",
+"w": 1967,
+"h": 2400,
+"tw": 393,
+"th": 480,
+"sz": [
+800,
+1400
+],
+"t": "Myśliwy"
+},
+{
+"f": "rysunek-karykatury-narciarz",
+"w": 1616,
+"h": 2322,
+"tw": 334,
+"th": 480,
+"sz": [
+800,
+1400
+],
+"t": "Narciarz"
+},
+{
+"f": "rysunek-karykatury-p1620756",
+"w": 1023,
+"h": 1439,
 "tw": 341,
 "th": 480,
-"t": "Karykatura, flamaster"
+"sz": [
+800
+],
+"t": ""
 },
 {
-"f": "rysunek-humor-p1770581",
-"w": 522,
-"h": 700,
-"tw": 358,
+"f": "rysunek-karykatury-p1620759",
+"w": 1024,
+"h": 1456,
+"tw": 338,
 "th": 480,
-"t": "Karykatura, ołówek"
+"sz": [
+800
+],
+"t": ""
 },
 {
-"f": "rysunek-humor-p1720107",
-"w": 486,
-"h": 700,
-"tw": 333,
+"f": "rysunek-karykatury-p1620761",
+"w": 1041,
+"h": 1459,
+"tw": 342,
 "th": 480,
-"t": "Harlejowiec, ołówek"
+"sz": [
+800
+],
+"t": ""
 },
 {
-"f": "rysunek-humor-p1730110",
-"w": 490,
-"h": 700,
+"f": "rysunek-karykatury-p1660396",
+"w": 1047,
+"h": 1464,
+"tw": 343,
+"th": 480,
+"sz": [
+800
+],
+"t": ""
+},
+{
+"f": "rysunek-karykatury-p1660402",
+"w": 1070,
+"h": 1488,
+"tw": 345,
+"th": 480,
+"sz": [
+800
+],
+"t": ""
+},
+{
+"f": "rysunek-karykatury-p1720292kadr",
+"w": 1684,
+"h": 2400,
+"tw": 337,
+"th": 480,
+"sz": [
+800,
+1400
+],
+"t": ""
+},
+{
+"f": "rysunek-karykatury-p1730110",
+"w": 1681,
+"h": 2400,
 "tw": 336,
 "th": 480,
-"t": "Księżniczka, ołówek"
+"sz": [
+800,
+1400
+],
+"t": ""
 },
 {
-"f": "rysunek-humor-para",
-"w": 502,
-"h": 700,
+"f": "rysunek-karykatury-p1770585",
+"w": 1800,
+"h": 2400,
+"tw": 360,
+"th": 480,
+"sz": [
+800,
+1400
+],
+"t": ""
+},
+{
+"f": "rysunek-karykatury-p1770587",
+"w": 1800,
+"h": 2400,
+"tw": 360,
+"th": 480,
+"sz": [
+800,
+1400
+],
+"t": ""
+},
+{
+"f": "rysunek-karykatury-p1970908",
+"w": 1800,
+"h": 2400,
+"tw": 360,
+"th": 480,
+"sz": [
+800,
+1400
+],
+"t": ""
+},
+{
+"f": "rysunek-karykatury-p1980338",
+"w": 1681,
+"h": 2400,
+"tw": 336,
+"th": 480,
+"sz": [
+800,
+1400
+],
+"t": ""
+},
+{
+"f": "rysunek-karykatury-p2020638",
+"w": 1287,
+"h": 2400,
+"tw": 257,
+"th": 480,
+"sz": [
+800
+],
+"t": ""
+},
+{
+"f": "rysunek-karykatury-p2020670",
+"w": 1789,
+"h": 2400,
+"tw": 358,
+"th": 480,
+"sz": [
+800,
+1400
+],
+"t": ""
+},
+{
+"f": "rysunek-karykatury-p2080697",
+"w": 1717,
+"h": 2400,
+"tw": 343,
+"th": 480,
+"sz": [
+800,
+1400
+],
+"t": ""
+},
+{
+"f": "rysunek-karykatury-p2170383",
+"w": 930,
+"h": 1310,
+"tw": 341,
+"th": 480,
+"sz": [
+800
+],
+"t": ""
+},
+{
+"f": "rysunek-karykatury-p2170640",
+"w": 1772,
+"h": 2400,
+"tw": 354,
+"th": 480,
+"sz": [
+800,
+1400
+],
+"t": ""
+},
+{
+"f": "rysunek-karykatury-para",
+"w": 1721,
+"h": 2400,
 "tw": 344,
 "th": 480,
-"t": "Para, ołówek"
+"sz": [
+800,
+1400
+],
+"t": "Para"
 }
 ],
 "rysunek_multiplikacje": [
