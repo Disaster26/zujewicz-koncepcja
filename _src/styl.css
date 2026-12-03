@@ -306,6 +306,7 @@ h1 span{display:block;font:400 clamp(17px,1.35vw,22px)/1.4 var(--sans);letter-sp
 .cta-in{display:grid;grid-template-columns:1fr auto auto;gap:24px 48px;align-items:center}
 .cta h2{font-size:clamp(32px,3.4vw,56px)}
 .cta .mail{margin:0}
+.cta-glowna{background:#fff}
 @media (max-width:960px){
  .komentarz{grid-template-columns:1fr;gap:14px}
  .cta-in{grid-template-columns:1fr;justify-items:start}

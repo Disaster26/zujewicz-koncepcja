@@ -182,7 +182,7 @@ def strona(sciezka, tytul, opis, tresc, aktywny='', glowna=False, extra_head='')
 <footer class="stopka">
  <div class="cztery-pas" aria-hidden="true"><b class="k1"></b><b class="k2"></b><b class="k3"></b><b class="k4"></b></div>
  <div class="w st-in">
-  <div><b>Andrzej Zujewicz</b><br>malarstwo, fotografia, grafika, rysunek<br>Suwalszczyzna<br><a href="mailto:zujewicz@poczta.onet.pl">zujewicz@poczta.onet.pl</a></div>
+  <div><b>Andrzej Zujewicz</b><br>malarstwo, fotografia, grafika, rysunek<br><a href="mailto:zujewicz@poczta.onet.pl">zujewicz@poczta.onet.pl</a></div>
   <div class="st-nav">{stnav1}</div>
   <div class="st-nav">{stnav2}</div>
  </div>
@@ -236,47 +236,12 @@ def indyw_html(lista):
     return ''.join(f'<li><span class="r">{r}</span><span><i>{e(t)}</i> {e(m)}</span></li>' for r, t, m in lista)
 
 
-CYTATY = [
-    ('„Posiada rzadką umiejętność by to, co robi pozostało świeże, autentyczne, jednocześnie dotykając powszechnie dyskutowanych kwestii.”', 'dr Katarzyna Zimna', 'artystka i teoretyk sztuki'),
-    ('„Kompozycje malarsko-kolażowe i fotografie, pełne są znaczeń, zostają w pamięci, bowiem wypływają z autentycznego przeżycia.”', 'Alicja Słowikowska', 'o cyklu Notatnik osobisty'),
-    ('„Cykl Zwierzęta domowe (…) jest chyba jedynym o tej tematyce cyklem we współczesnym malarstwie polskim.”', 'Zdzisław Jaroszek', 'artysta malarz, były dyrektor BWA w Suwałkach'),
-]
-cytaty_html = ''.join(f'<blockquote><p>{e(c)}</p><footer>{e(a)}<small>{e(o)}</small></footer></blockquote>' for c, a, o in CYTATY)
-
-
 def okladka(x, pre):
     src = f"{pre}img/p/{x['f']}{'-m' if x['th'] < x['h'] else ''}.webp"
     return src, x['tw'], x['th']
 
 
 # ---------- strona główna ----------
-def wybor(dz, n=6):
-    out, i = [], 0
-    while len(out) < n:
-        for k, s, c in dz[4]:
-            if i < len(P[k]) and len(out) < n:
-                out.append((P[k][i], c))
-        i += 1
-    return out
-
-
-skroty = ''
-for dz in DZIALY:
-    key, nazwa, nr, opis, cykle = dz
-    ile = sum(len(P[k]) for k, s, c in cykle)
-    prace = ''.join(kafel(x, c, nazwa, '') for x, c in wybor(dz))
-    skroty += f'''
-<section class="dzial skrot d-{key}" aria-labelledby="h-{key}">
- <div class="w">
-  <header class="dz-head">
-   <h2 id="h-{key}">{znacznik(nr)}<a href="{key}/">{nazwa}</a></h2>
-   <p>{e(opis)}</p>
-  </header>
-  <div class="sciana">{prace}</div>
-  <p class="dalej"><a class="btn btn-l" href="{key}/">{nazwa}: wszystkie cykle <small>({len(cykle)} cykli, {ile} prac)</small></a></p>
- </div>
-</section>'''
-
 liczba = sum(len(v) for v in P.values())
 osoba = {'@context': 'https://schema.org', '@type': 'Person', 'name': 'Andrzej Zujewicz', 'url': BAZA,
          'jobTitle': 'artysta malarz, grafik, rysownik, fotograf', 'birthDate': '1971', 'birthPlace': 'Zabrze',
@@ -309,40 +274,8 @@ glowna = f'''
   </ul>
  </div>
 </section>
-{skroty}
-<section class="omnie" aria-labelledby="h-om">
- <div class="w om-in">
-  <figure class="om-fot">
-   <a href="img/p/malarstwo-notatnik-osobisty-14-2.webp" data-w="700" data-h="700" data-cap="Duoportret, dyptyk, olej, płyta, 160x160 cm, 2015"><img src="img/p/malarstwo-notatnik-osobisty-14-2-m.webp" srcset="img/p/malarstwo-notatnik-osobisty-14-2-m.webp 480w, img/p/malarstwo-notatnik-osobisty-14-2.webp 700w" sizes="(max-width: 700px) 92vw, 480px" width="480" height="480" loading="lazy" alt="Duoportret, dyptyk, Andrzej Zujewicz"></a>
-   <figcaption><i>Duoportret</i><span>dyptyk, olej, płyta, 160x160 cm, 2015</span></figcaption>
-  </figure>
-  <div class="om-txt">
-   <h2 id="h-om">O mnie</h2>
-   <p>Urodziłem się w 1971 roku w Zabrzu. Studiowałem na Wydziale Grafiki i Malarstwa Akademii Sztuk Pięknych w Krakowie, dyplom z malarstwa obroniłem z wyróżnieniem w pracowni prof. Włodzimierza Kunza.</p>
-   <p>Po studiach zamieszkałem w Żubrówce na Suwalszczyźnie. W Suwalskim Ośrodku Kultury zajmuję się edukacją plastyczną, organizuję wystawy, warsztaty i prezentacje.</p>
-   <p><a class="link" href="o-mnie.html">Więcej o mnie, nagrody i wyróżnienia</a></p>
-  </div>
- </div>
-</section>
 
-<section class="wystawy" aria-labelledby="h-wy">
- <div class="w">
-  <h2 id="h-wy">Wystawy</h2>
-  <p class="podt">Kilkadziesiąt wystaw zbiorowych w kraju i za granicą oraz wystawy indywidualne od 1993 roku. Ostatnie z nich:</p>
-  <ol class="indyw">{indyw_html(INDYW[:6])}</ol>
-  <p class="dalej"><a class="link" href="wystawy.html">Pełna lista wystaw 1993-2025 ({ile_wystaw} pozycji)</a></p>
- </div>
-</section>
-
-<section class="teksty" aria-labelledby="h-te">
- <div class="w">
-  <h2 id="h-te">Teksty o twórczości</h2>
-  <div class="cytaty">{cytaty_html}</div>
-  <p class="dalej"><a class="link" href="teksty.html">Przeczytaj pełne teksty</a></p>
- </div>
-</section>
-
-<section class="cta" aria-labelledby="h-cta">
+<section class="cta cta-glowna" aria-labelledby="h-cta">
  <div class="w cta-in">
   <h2 id="h-cta">Pytanie o pracę lub wystawę?</h2>
   <p class="mail"><a href="mailto:zujewicz@poczta.onet.pl">zujewicz@poczta.onet.pl</a></p>
@@ -350,13 +283,8 @@ glowna = f'''
  </div>
 </section>'''
 strony.append(strona('index.html', 'Andrzej Zujewicz - malarstwo, fotografia, grafika, rysunek',
-                     'Andrzej Zujewicz, malarz, grafik, rysownik i fotograf z Suwalszczyzny, absolwent ASP w Krakowie. Prace w cyklach, biogram, wystawy i kontakt.',
+                     'Andrzej Zujewicz, malarz, grafik, rysownik i fotograf, absolwent ASP w Krakowie. Malarstwo, fotografia, grafika i rysunek w cyklach, wystawy i kontakt.',
                      glowna, glowna=True, extra_head=f'<script type="application/ld+json">{json.dumps(osoba, ensure_ascii=False)}</script>'))
-
-glowna_b = glowna.replace(skroty, '', 1)
-strona('wariant-glowna.html', 'Andrzej Zujewicz - malarstwo, fotografia, grafika, rysunek',
-       'Andrzej Zujewicz, malarz, grafik, rysownik i fotograf z Suwalszczyzny, absolwent ASP w Krakowie. Prace w cyklach, biogram, wystawy i kontakt.',
-       glowna_b, glowna=True)
 
 # ---------- działy i cykle ----------
 for key, nazwa, nr, opis, cykle in DZIALY:
