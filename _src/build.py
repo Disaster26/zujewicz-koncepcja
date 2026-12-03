@@ -77,6 +77,12 @@ KOMENTARZE = {
         ],
         'opis': 'Hasłoobrazy: obrazy w technice stemplowej o monotonii życia i cykliczności zjawisk w przyrodzie. Komentarz autora i 61 prac z podpisami.',
     },
+    'malarstwo_notatnik-osobisty': {
+        'akapity': [
+            'Cykl Notatnik osobisty dotyczy mojego osobistego życia, jest swego rodzaju pamiętnikiem, są zatem liczne autoportrety, jest rodzina, są osobiste przemyślenia dotyczące sztuki. Tworzony jest przez kolejne lata, jest cyklem otwartym.',
+        ],
+        'opis': 'Notatnik osobisty: otwarty cykl obrazów i obiektów, swego rodzaju pamiętnik artysty z autoportretami, rodziną i przemyśleniami o sztuce. Komentarz autora i 42 prac z podpisami.',
+    },
     'malarstwo_martwe-natury': {
         'akapity': [
             'Codziennie przemierzając drogę do pracy widziałem zmasakrowane ciała małych i większych zwierząt, wgniecionych nieraz w asfalt kołami pędzących samochodów lub potrącone i leżące tuż przy krawędzi jezdni. Najpierw powstał cykl fotografii pt. <a href="{pre}fotografia/slady-zycia.html">„Ślady życia”</a>, ukazujący reporterskim spojrzeniem te martwe natury, dopiero po kilkunastu latach powstało 7 obrazów nawiązujących do cyklu fotograficznego.',
@@ -85,6 +91,13 @@ KOMENTARZE = {
         ],
         'opis': 'Siedem obrazów olejnych z 2017 roku nawiązujących do cyklu fotografii Ślady życia. Komentarz autora o kruchości życia i śmierci zwierząt na drogach.',
     },
+}
+
+# okładki cykli wybrane przez autora (początek tytułu pracy); reszta = pierwsza praca cyklu
+OKLADKI = {
+    'malarstwo_hasloobrazy': 'Luna,',
+    'malarstwo_notatnik-osobisty': 'Relax,',
+    'malarstwo_czlowiek': 'Żołnierka,',
 }
 
 MENU = [('malarstwo/', 'Malarstwo', 'n2', 'malarstwo'), ('fotografia/', 'Fotografia', 'n1', 'fotografia'),
@@ -291,7 +304,8 @@ for key, nazwa, nr, opis, cykle in DZIALY:
     pre = '../'
     karty = ''
     for k, slug, c in cykle:
-        src, tw, th = okladka(P[k][0], pre)
+        wyb = next((x for x in P[k] if OKLADKI.get(k) and x['t'].startswith(OKLADKI[k])), P[k][0])
+        src, tw, th = okladka(wyb, pre)
         n = len(P[k])
         slowo = 'fotografii' if key == 'fotografia' else ('prace' if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else 'prac')
         karty += (f'<li><a class="karta" href="{slug}.html"><span class="ok-img"><img src="{src}" width="{tw}" height="{th}" loading="lazy" decoding="async" alt=""></span>'
