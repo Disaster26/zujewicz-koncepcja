@@ -53,7 +53,7 @@ KOMENTARZE = {
     },
     'malarstwo_zwierzeta-domowe': {
         'akapity': [
-            'Cykl „Zwierzęta domowe” powstał dzięki stypendium otrzymanego z Ministerstwa Kultury i Sztuki. Po ukończeniu studiów i przeprowadzce z Krakowa na Suwalszczyznę, naturalnie moje zainteresowania światem zwierząt nabrały innego wymiaru. Z wyimaginowanego na bardziej realny, prosty. Ważne dla mnie w tym momencie były relacje człowieka i zwierząt hodowlanych i udomowionych, szczególnie w środowisku wiejskim, w którym zamieszkałem.',
+            'Cykl „Zwierzęta domowe” powstał dzięki stypendium otrzymanego z Ministerstwa Kultury i Sztuki. Po ukończeniu studiów i przeprowadzce z Krakowa na Suwalszczyznę, naturalnie moje zainteresowania światem zwierząt nabrały innego wymiaru. Z wyimaginowanego na bardziej realny, prosty. Ważne dla mnie w tym momencie były relacje człowieka do zwierząt hodowlanych i udomowionych, szczególnie w środowisku wiejskim, w którym zamieszkałem.',
         ],
         'opis': 'Zwierzęta domowe: cykl obrazów ze stypendium Ministerstwa Kultury i Sztuki o relacjach człowieka i zwierząt na wsi. Komentarz autora i 33 prace z podpisami.',
     },
